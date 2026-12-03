@@ -1,8 +1,8 @@
 # One-Star Review, Written by the Cat
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
-[![GitHub](https://img.shields.io/badge/GitHub-iosai2035%2Fone--star--review--cat--20261204-blue)](https://github.com/iosai2035/one-star-review-cat-20261204)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
+[![rank](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/iosai2035/one-star-review-cat-20261204/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
+[![reward](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/iosai2035/one-star-review-cat-20261204/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
 
 A deterministic Python 3 program (standard library only) that writes the
 funniest one-star review a house cat would leave for its owner's
@@ -78,6 +78,8 @@ rather than a broken assumption about fairness.
 
 ## Run it
 
+From the repository root, with Python 3.8 or newer installed:
+
 ```sh
 python3 main.py
 cat /output/entry.txt
@@ -88,6 +90,10 @@ The program prints the full scores table, then writes the winning line to
 gate before writing: the entry must be 1–130 UTF-8 characters, not only
 whitespace, and the program exits non-zero if the winner ever violated
 it. The file holds exactly the winning line, with no trailing newline.
+
+To confirm the entry yourself, check that the file contains a single
+line of 122 characters — the printer line quoted above — and that running
+`python3 main.py` a second time produces byte-identical output.
 
 ## Tests
 
